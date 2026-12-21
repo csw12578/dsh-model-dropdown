@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/package.json
+!/cordis.patch.yml
+!/README.md
+!/LICENSE
+!/icon.svg
+!/lib/
+!/locale/
+!/docs/
+!/*.cmd
