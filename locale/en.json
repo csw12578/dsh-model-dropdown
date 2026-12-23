@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Two-column model dropdown",
-    "description": "Replaces the composer's model menu with a two-column picker: choose a provider on the left, a model on the right, then confirm the switch and optionally pick a reasoning effort in the footer. Disables the official ui-model-selection while enabled, so its built-in search, keyboard navigation, extension slots, and /model popup are not available."
+    "description": "Replaces the composer's model menu with a two-column picker: choose a provider on the left, a model on the right, then confirm the switch and optionally pick a reasoning effort in the footer. Root sessions also get a Team mode (Agent Teams) switch in the panel header. Disables the official ui-model-selection while enabled, so its built-in search, keyboard navigation, extension slots, and /model popup are not available."
   }
 }

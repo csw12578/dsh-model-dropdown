@@ -1,7 +1,7 @@
 {
   "name": "dsh-model-dropdown",
-  "version": "1.0.0",
-  "description": "Two-column model dropdown for the DSH composer: pick a provider on the left, a model on the right, and a reasoning effort in the footer.",
+  "version": "1.1.0",
+  "description": "Two-column model dropdown for the DSH composer with a built-in Team mode (Agent Teams) switch: pick a provider on the left, a model on the right, and a reasoning effort in the footer.",
   "license": "MIT",
   "type": "module",
   "main": "lib/index.js",
@@ -30,7 +30,8 @@
     "deepseek-harness",
     "ui",
     "model-picker",
-    "dropdown"
+    "dropdown",
+    "agent-teams"
   ],
   "engines": {
     "node": ">=22",
