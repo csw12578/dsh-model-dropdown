@@ -1,6 +1,6 @@
 {
   "name": "dsh-model-dropdown",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Two-column model dropdown for the DSH composer with a built-in Team mode (Agent Teams) switch: pick a provider on the left, a model on the right, and a reasoning effort in the footer.",
   "license": "MIT",
   "type": "module",
